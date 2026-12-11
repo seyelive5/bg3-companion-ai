@@ -114,7 +114,7 @@ The line at the top of the screen (hover it to see **why** it chose that) can be
 |---|---|
 | 언어 · Language | 자동(게임 언어) · English · 한국어 — 한국어는 게임 언어가 한국어일 때만 (SE 창 글꼴) |
 | 단축키 · Hotkey | 위 다섯 가지 / the five above |
-| 차례 표시 · Turn display | 머리 위 표시(기본 켬) · 위쪽 줄(기본 끔) · 마우스를 올리면 이유 · 애니메이션 끄기 · AI 동료가 행동하는 동안 클릭 무시 · 카메라 따라가기(기본 켬) · 집중 표적 머리 위 표시(기본 켬) / label above the character (on) · line at the top (off) · reasons on hover · no animation · ignore clicks while an AI companion is acting · camera follows the AI companion (on) · mark the focus target above its head (on) |
+| 차례 표시 · Turn display | 머리 위 표시(기본 켬) · 위쪽 줄(기본 끔) · 마우스를 올리면 이유 · 애니메이션 끄기 · AI 동료가 행동하는 동안 클릭 무시 · 카메라 따라가기(기본 켬) · 집중 표적 머리 위 표시(기본 켬) · 싸움 뒤 전투 요약(기본 끔) / label above the character (on) · line at the top (off) · reasons on hover · no animation · ignore clicks while an AI companion is acting · camera follows the AI companion (on) · mark the focus target above its head (on) · battle recap after a fight (off) |
 | 반응 · Reactions | 주문 슬롯을 쓰는 반응(방어막 · 주문 방해 …)도 AI 가 쓸지 / let the AI use reactions that cost spell slots (Shield, Counterspell…) |
 | 광역 주문 · Area spells | **아군 피격 허용 / 허용 안 함** — 허용이면 "적에게 주는 피해 − 아군 피해 × 4" 가 다른 행동보다 클 때만 씁니다 (Larian 의 적 AI 와 같은 무게) |
 | 소환 주문 · Summons | 전투 중에 AI 가 소환 주문 쓰기 (기본 켬) — 끄면 이미 불러낸 소환수만 움직입니다 / let the AI cast summon spells in combat (on by default); when off, summons already out still act |
@@ -199,6 +199,8 @@ or an ally the spell could knock down. This also applies to area effects that hu
 - 허점 공격을 맞고 멈춘 걸음은 곧바로 이어 걷습니다. 걸어서 지나가면 허점 공격을 맞는 길은 점프 · 비행 · 순간이동으로 그 구간을 넘는 길과 견줍니다 (뒤쪽은 덜 시험했습니다)
 - 별의 회합 드루이드의 별자리 형태처럼 형태를 바꾸면 못 쓰게 되는 주문은 먼저 쓰고 바꿉니다 (덜 시험했습니다)
 - 안개구름처럼 시야를 막는 구름에 가린 땅에는 소환 · 땅을 겨냥하는 주문을 쓰지 않습니다 (덜 시험했습니다)
+- 우리 편을 전투에서 떼어 놓거나 못 움직이게 하는 주문 (추방 등) 은 AI 가 맡은 아군에게도 걸지 않고, 추방된 아군에게는 치유 · 강화를 쓰지 않습니다 (덜 시험했습니다)
+- 게임이 받아 주지 않은 던지기는 그 차례에 다시 고르지 않고 남은 행동으로 다른 일을 합니다
 - 소환수도 같이 몹니다
 
 ## 버그 제보 / Bug reports
@@ -230,6 +232,7 @@ If the game crashes to desktop, the debug report can't be made. Please attach th
 - 특수 기믹이 있는 전투는 아직 손대지 않았습니다.
 - 적이 아주 많은 전투에서는 동료 한 명이 몇 초씩, 드물게는 한 차례에 20초 넘게 생각할 수 있습니다 — 설정의 **생각 시간**으로 줄일 수 있습니다. 생각하는 동안 게임이 멈추지는 않지만 1 초 안쪽으로 잠깐 끊길 수 있습니다. / In large fights a companion may think for several seconds, rarely for over 20 seconds in one turn; you can lower **Thinking time** in Settings. The game keeps running while it thinks, but it can stutter briefly (under a second).
 - 안개 · 어둠 속에서는 동료가 옮길 자리를 고르느라 오래 생각할 수 있습니다 (조사하고 있습니다). / Inside fog or darkness, a companion can take a long time choosing where to move (being looked into).
+- 낭떠러지 곁에서 동료를 밀어낼 수 있는 적이 많으면, 동료가 차례를 시작할 때 아주 오래 (수십 초) 생각할 수 있습니다 (조사하고 있습니다). / Next to a drop, when many enemies can shove, a companion can think for a very long time (tens of seconds) at the start of its turn (being looked into).
 - AI 가 스스로 고르는 야생 형상 변신 · 풀기는 아직 덜 시험했습니다 (변신술사 역할로 고른 동료는 시험했습니다). / Wild Shape picked by the AI on its own, and changing back, is less tested than the Shapeshifter role.
 - 멀티플레이 · 패드는 시험하지 않았습니다 (카메라 따라가기는 혼자 하는 판 기준입니다). / Multiplayer and controllers are untested.
 
